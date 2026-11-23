@@ -1,6 +1,5 @@
 # Hi there, I'm Wong Yan Kang! 👋
 
-<!-- 大头照与自我介绍并排 -->
 <table>
   <tr>
     <td width="70%" valign="top">
