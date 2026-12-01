@@ -35,7 +35,7 @@
 
 ### Hi there, I'm Wong Yan Kang! 👋
 
-I'm an enthusiastic **Data Engineering** student at **Universiti Teknologi Malaysia (UTM)** 🎓, hailing from **Kota Tinggi, Johor**.
+I'm an enthusiastic **Data Engineering** student at **Universiti Teknologi Malaysia (UTM)** 🎓, hailing from **Johor，Malaysia**.
 
 As an **ENFP (The Campaigner)**, I am curious, creative, and always eager to explore new ideas, build meaningful connections, and solve real-world problems. 💡
 
